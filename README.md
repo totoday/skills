@@ -11,13 +11,13 @@ Small, reusable skills for agent work.
 Using the skills CLI:
 
 ```bash
-npx --package=skills -- skills add totoday/skills@ship-with-evidence -g -y
+npx --package=skills -- skills add totoday/skills@ship-with-evidence -g -a claude-code -y
 ```
 
 If your `npx` resolves package binaries directly, the shorter form also works:
 
 ```bash
-npx skills add totoday/skills@ship-with-evidence -g -y
+npx skills add totoday/skills@ship-with-evidence -g -a claude-code -y
 ```
 
 Manual install for Claude Code:
